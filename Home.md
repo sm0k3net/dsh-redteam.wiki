@@ -1,6 +1,8 @@
 # dsh-redteam
 
-`dsh-redteam` is a Red Team workbench for [DeepSeek Harness](https://github.com/deepseek-ai/dsh). It
+**Website:** <https://sm0k3net.github.io/dsh-redteam/> · **Source:** <https://github.com/sm0k3net/dsh-redteam> · **Releases:** <https://github.com/sm0k3net/dsh-redteam/releases>
+
+`dsh-redteam` is a Red Team workbench for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness). It
 gives the agent 38 `pentest_*` tools and gives you a native right-sidebar panel that shows the
 engagement as it happens — PTES phases, findings, command output, approvals, evidence and the final
 report. Both halves read and write the same store, so nothing the agent does is invisible and

@@ -1,5 +1,9 @@
 **dsh-redteam**
 
+- [Website](https://sm0k3net.github.io/dsh-redteam/)
+- [Repository](https://github.com/sm0k3net/dsh-redteam)
+- [Releases](https://github.com/sm0k3net/dsh-redteam/releases)
+
 **Start here**
 - [Home](Home)
 - [Installation](Installation)
