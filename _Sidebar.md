@@ -1,8 +1,7 @@
 **dsh-redteam**
 
 - [Website](https://sm0k3net.github.io/dsh-redteam/)
-- [Repository](https://github.com/sm0k3net/dsh-redteam)
-- [Releases](https://github.com/sm0k3net/dsh-redteam/releases)
+- [Sample deliverables](Samples)
 
 **Start here**
 - [Home](Home)
@@ -30,5 +29,6 @@
 **Project**
 - [Contributing](Contributing)
 - [Roadmap](Roadmap)
+- [Release notes 1.1.0](Release-Notes-1.1.0)
 - [Release notes 1.0.0](Release-Notes-1.0.0)
 - [Repository](https://github.com/sm0k3net/dsh-redteam)
